@@ -1,0 +1,12 @@
+{
+  "name": "matjip-sample",
+  "version": "1.0.0",
+  "description": "맛집 소개 샘플 홈페이지",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

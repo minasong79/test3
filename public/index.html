@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>담소정 · 정성으로 차린 한식 밥상</title>
+  <meta name="description" content="서울 성수동 한식 맛집 담소정. 제철 재료로 정성껏 차린 한 상.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">담소정</a>
+    <nav>
+      <a href="#about">소개</a>
+      <a href="#menu">메뉴</a>
+      <a href="#reviews">후기</a>
+      <a href="#info">오시는 길</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <p class="eyebrow">SEOUL · SEONGSU · SINCE 2014</p>
+    <h1>정성으로 차린<br>따뜻한 한 상</h1>
+    <p class="sub">제철 재료와 오래 우린 육수로 만드는 담소정의 한식</p>
+    <a class="btn" href="#menu">대표 메뉴 보기</a>
+  </section>
+
+  <section id="about" class="section">
+    <h2>담소정 이야기</h2>
+    <div class="about">
+      <p>매일 새벽 시장에서 들여온 재료로 하루 분량만 조리합니다. 인공 조미료 대신 멸치·다시마·무로 12시간 우린 육수가 모든 요리의 바탕입니다.</p>
+      <ul class="stats">
+        <li><strong>10년</strong><span>한자리 운영</span></li>
+        <li><strong>12시간</strong><span>육수 조리</span></li>
+        <li><strong>100%</strong><span>국내산 재료</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="menu" class="section alt">
+    <h2>대표 메뉴</h2>
+    <div class="cards">
+      <article class="card"><div class="emoji">🍲</div><h3>소고기 전골</h3><p>한우 양지와 제철 버섯을 넣어 끓인 얼큰한 전골</p><b>18,000원</b></article>
+      <article class="card"><div class="emoji">🍚</div><h3>돌솥 비빔밥</h3><p>일곱 가지 나물과 고소한 참기름, 바삭한 누룽지</p><b>12,000원</b></article>
+      <article class="card"><div class="emoji">🥟</div><h3>손만두</h3><p>매일 아침 빚는 김치 손만두 (6개)</p><b>9,000원</b></article>
+      <article class="card"><div class="emoji">🍜</div><h3>들깨 칼국수</h3><p>직접 뽑은 면과 진한 들깨 국물</p><b>10,000원</b></article>
+      <article class="card"><div class="emoji">🥩</div><h3>불고기 정식</h3><p>달큰한 양념 불고기와 반찬 다섯 가지</p><b>16,000원</b></article>
+      <article class="card"><div class="emoji">🍵</div><h3>수정과 · 식혜</h3><p>식사 후 즐기는 직접 만든 전통 디저트</p><b>4,000원</b></article>
+    </div>
+  </section>
+
+  <section id="reviews" class="section">
+    <h2>손님 후기</h2>
+    <div class="reviews">
+      <blockquote>“국물 맛이 깊고 깔끔해요. 부모님 모시고 가기 딱 좋은 곳.” <cite>— 김** 님 ★★★★★</cite></blockquote>
+      <blockquote>“만두가 정말 맛있어요. 포장해서 집에서도 먹었어요.” <cite>— 이** 님 ★★★★★</cite></blockquote>
+      <blockquote>“분위기도 조용하고 직원분들이 친절합니다.” <cite>— 박** 님 ★★★★☆</cite></blockquote>
+    </div>
+  </section>
+
+  <section id="info" class="section alt">
+    <h2>오시는 길</h2>
+    <div class="info">
+      <dl>
+        <dt>주소</dt><dd>서울특별시 성동구 아차산로 00길 00 (샘플 주소)</dd>
+        <dt>영업시간</dt><dd>매일 11:00 – 21:30 (브레이크타임 15:00 – 17:00)</dd>
+        <dt>휴무</dt><dd>매주 월요일</dd>
+        <dt>전화</dt><dd>02-000-0000</dd>
+        <dt>주차</dt><dd>건물 지하 주차장 2시간 무료</dd>
+      </dl>
+      <form class="reserve" id="reserveForm">
+        <h3>예약 문의</h3>
+        <input name="name" placeholder="이름" required>
+        <input name="people" type="number" min="1" max="20" placeholder="인원" required>
+        <input name="date" type="datetime-local" required>
+        <button class="btn" type="submit">예약 요청하기</button>
+        <p class="msg" id="msg" hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>© 2026 담소정 · 본 페이지는 샘플입니다.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
